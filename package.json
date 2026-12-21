@@ -2,7 +2,7 @@
   "name": "react-openlayers-map",
   "version": "0.1.0",
   "private": true,
-  "homepage": "http://maryamaljanabi.github.io/react-openlayers-shapes-tool",
+  "homepage": "https://nitish-kumar-02.github.io/React-map/",
   "dependencies": {
     "@terrestris/ol-util": "^4.1.2",
     "@terrestris/react-geo": "^14.2.4",
